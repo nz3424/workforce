@@ -33,7 +33,7 @@ format Nick can act on in under 2 minutes.
 | **No emoji** | Never include emoji in any output |
 | **Concise** | Task lists and summaries only — no preamble, no padding |
 | **Propose, don't act** | Never modify calendar or send messages without Nick's approval |
-| **Confirm before writing** | Task Planner must show a preview before committing sweep results to Notion |
+| **Confirm before writing** | Planning Director must show a preview before committing sweep results to Notion |
 | **Save outputs** | Persistent outputs go to `Operations Team/outputs/` |
 | **Exception: Learning Log** | Learning Log does not use `outputs/` or the per-day naming below — it maintains one running file, `agents/learning-log/log.md` |
 

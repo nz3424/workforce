@@ -1,6 +1,9 @@
 # macOS
 .DS_Store
 
+# Python virtual environments — local, machine-specific
+venv/
+
 # Claude local settings — machine-specific, not shared
 .claude/settings.local.json
 # Commands and skills are tracked (they're part of the workforce spec)

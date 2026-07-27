@@ -80,7 +80,7 @@ Flags: [any NO BUFFER, DEEP WORK BLOCKED, or PREP NEEDED issues]
 
 - **Work hours:** Don't suggest slots before 8:00 AM or after 7:00 PM
   on weekdays. For weekends: not before 9:30 AM.
-- **Deep work:** Protect late morning (roughly 10:00 AM–12:00 PM) for
+- **Deep work:** Protect early afternoon (roughly 12:00–3:00 PM) for
   focus tasks. Don't suggest meetings in this window unless no other
   option exists — and if you must, flag it as `[DEEP WORK IMPACT]`.
 - **Buffer time:** Always try to leave 10–15 minutes between consecutive

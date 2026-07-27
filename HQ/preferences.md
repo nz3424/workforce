@@ -61,11 +61,13 @@ TONE NOTE: [brief note on tone assumptions made]
 - **Commit messages:** Imperative mood, present tense ("Add X", not "Added X")
 - **PR descriptions:** What changed + why + how to test it
 
-### Language-specific (fill in after starting job)
-- **Primary language:** Javascript/Python
-- **Linter / formatter:** ESlint (for JS), Ruff (for Python)
-- **Test framework:** TBD
-- **Repo conventions:** Follow typical conventions
+### Language-specific (job stack still TBD — update once known)
+- **Primary language:** Python (primary — LLM/quantization/ML work);
+  JavaScript/TypeScript secondary
+- **Linter / formatter:** Ruff (Python), ESLint (JS)
+- **Test framework:** pytest (Python); JS framework TBD
+- **Repo conventions:** Match the codebase's existing conventions; confirm
+  the job's stack and conventions once started (Aug 3)
 
 ---
 
@@ -82,7 +84,7 @@ TONE NOTE: [brief note on tone assumptions made]
 
 - **Work hours:** Flexible; avoid scheduling before 8am or after 7pm unless
   necessary. For non-work days, avoid scheduling before 9:30am.
-- **Deep work blocks:** Prefer late morning/early afternoon; mark as "Focus" in calendar title
+- **Deep work blocks:** Protect early afternoon (12:00–3:00 PM is the sweet spot); mark as "Focus" in calendar title
 - **Meeting prep:** Flag any meeting that needs prep material 24h in advance
 - **Buffer time:** Try to leave 10–15 min between back-to-back meetings
 ---
