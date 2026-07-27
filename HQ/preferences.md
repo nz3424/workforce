@@ -61,11 +61,13 @@ TONE NOTE: [brief note on tone assumptions made]
 - **Commit messages:** Imperative mood, present tense ("Add X", not "Added X")
 - **PR descriptions:** What changed + why + how to test it
 
-### Language-specific (fill in after starting job)
-- **Primary language:** Javascript/Python
-- **Linter / formatter:** ESlint (for JS), Ruff (for Python)
-- **Test framework:** TBD
-- **Repo conventions:** Follow typical conventions
+### Language-specific (job stack still TBD — update once known)
+- **Primary language:** Python (primary — LLM/quantization/ML work);
+  JavaScript/TypeScript secondary
+- **Linter / formatter:** Ruff (Python), ESLint (JS)
+- **Test framework:** pytest (Python); JS framework TBD
+- **Repo conventions:** Match the codebase's existing conventions; confirm
+  the job's stack and conventions once started (Aug 3)
 
 ---
 

@@ -9,7 +9,7 @@
 
 Each contact has a **tone profile** and any relevant **context** agents should
 know. Before drafting an email, find the recipient here. If they're not listed,
-default to the "Professional & direct" tone from CLAUDE.md.
+default to the "Friendly and direct" tone from CLAUDE.md.
 
 ---
 
@@ -35,7 +35,7 @@ default to the "Professional & direct" tone from CLAUDE.md.
 - **Relationship:** Direct manager at new job
 - **Email:** TBD — update when you start
 - **Tone:** Professional and direct; confident but not overfamiliar early on
-- **Sign-off:** "Best, Nick"
+- **Sign-off:** "Best, Nick Zhu"
 - **Notes:** First impressions matter — be concise, come prepared, show
   initiative. Update this entry once you've gotten a feel for their style.
 
@@ -43,7 +43,7 @@ default to the "Professional & direct" tone from CLAUDE.md.
 - **Relationship:** Academic — reference letters, advice
 - **Email:** TBD
 - **Tone:** Respectful and warm; reference shared context (class, project)
-- **Sign-off:** "Best, Nick" or "Thank you, Nick"
+- **Sign-off:** "Best, Nick Zhu" or "Thank you, Nick Zhu"
 - **Notes:** Always acknowledge their time; be specific about the ask.
 
 ---
@@ -52,7 +52,7 @@ default to the "Professional & direct" tone from CLAUDE.md.
 
 ### Recruiters & Professional Contacts
 - **Tone:** Enthusiastic, polished, concise
-- **Sign-off:** "Best, Nick"
+- **Sign-off:** "Best, Nick Zhu"
 - **Rules:** Lead with the value prop; no long intros; always include a clear
   ask or next step
 

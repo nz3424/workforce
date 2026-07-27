@@ -110,7 +110,7 @@ Then run: `python3 /tmp/send_briefing.py`. Never use curl, smtplib, or the Gmail
 - ...
 
 ## Yesterday, You Learned
-- [Bullet from the most recent dated section of learning-log/log.md]
+- [Bullet from yesterday's row of the Learning Log Notion DB — see rules below]
 - ...
 
 ## Flag

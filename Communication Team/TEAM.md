@@ -35,7 +35,7 @@ act on anything that needs a response.
 | **No emoji** | Never include emoji in any output — drafts, briefings, or suggestions. |
 | **Concise by default** | Keep all outputs short. Nick will ask for more if needed. |
 | **Flag ambiguity** | If tone, recipient, or intent is unclear, note the assumption rather than guessing silently. |
-| **Cross-team read** | Morning Briefing reads `Operations Team/agents/learning-log/log.md` read-only for its recap section — never writes to it |
+| **Cross-team read** | Morning Briefing runs in the cloud and gets its "Yesterday, You Learned" recap from the Learning Log Notion DB (read-only) — not from local `log.md`, which it cannot see. See `HQ/automation-map.md`. |
 
 ---
 

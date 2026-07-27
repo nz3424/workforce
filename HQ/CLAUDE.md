@@ -52,7 +52,7 @@ These are in priority order. When in doubt about what matters, refer here.
   stiff; no unnecessary padding
 - **With peers / friends:** Casual and conversational
 - **With recruiters / external contacts:** Polished, enthusiastic, brief
-- **Sign-off (professional):** "Best, Nick"
+- **Sign-off (professional):** "Best, Nick Zhu"
 - **Sign-off (casual):** "Thanks, Nick" or just "Nick"
 
 ### General writing principles
@@ -116,7 +116,7 @@ Every agent in the workforce has two levels of memory:
 | Level | File | Scope |
 |---|---|---|
 | **Workforce-wide** | `HQ/memory.md` | Active projects, open threads, major decisions — shared across all agents |
-| **Agent-specific** | `[Team]/agents/memory/[agent-name].md` | Learnings, preferences, and run logs specific to that agent |
+| **Agent-specific** | `[Team]/agents/[agent-name]/memory.md` | Learnings, preferences, and run logs specific to that agent |
 
 ### File location pattern
 
