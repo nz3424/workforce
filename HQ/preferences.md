@@ -84,7 +84,7 @@ TONE NOTE: [brief note on tone assumptions made]
 
 - **Work hours:** Flexible; avoid scheduling before 8am or after 7pm unless
   necessary. For non-work days, avoid scheduling before 9:30am.
-- **Deep work blocks:** Prefer late morning/early afternoon; mark as "Focus" in calendar title
+- **Deep work blocks:** Protect early afternoon (12:00–3:00 PM is the sweet spot); mark as "Focus" in calendar title
 - **Meeting prep:** Flag any meeting that needs prep material 24h in advance
 - **Buffer time:** Try to leave 10–15 min between back-to-back meetings
 ---

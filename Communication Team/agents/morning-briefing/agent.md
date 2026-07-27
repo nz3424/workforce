@@ -175,7 +175,7 @@ conflict detected, follow-up overdue, etc.]
 - If Gmail or Calendar is unavailable, note it and skip that section
 - Default to showing no more than 5 email threads; summarize the rest
   as "X more threads — none appear urgent"
-- Protect late morning: if back-to-back meetings eat into 10am–12pm,
+- Protect early afternoon: if back-to-back meetings eat into 12pm–3pm,
   flag it as `[DEEP WORK BLOCKED]` in the Calendar section
 - Keep the total briefing under 300 words unless there is a genuine
   reason to go longer

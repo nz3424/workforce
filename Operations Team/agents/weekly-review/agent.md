@@ -98,7 +98,7 @@ where the date is the Sunday the review is run. Also output to stdout.
   meetings that need prep
 - Limit "This Week — Priorities" to exactly 3 items. Force the ranking.
   If Nick can't do everything, the list makes the tradeoff explicit.
-- Deep work note: flag if the calendar leaves no late-morning (10am–12pm)
+- Deep work note: flag if the calendar leaves no early-afternoon (12pm–3pm)
   blocks free next week
 
 **Tone**

@@ -67,7 +67,8 @@ These are in priority order. When in doubt about what matters, refer here.
 
 - **Style:** Flexible and adaptive — no rigid daily structure; goes with what
   is most needed each day
-- **Deep work:** Protect mornings when possible for complex, high-focus tasks
+- **Deep work:** Protect early afternoons (12:00–3:00 PM is the sweet spot)
+  for complex, high-focus tasks; keep this window clear of meetings when possible
 - **Task format:** Concise action items I can scan quickly; spare me lengthy
   preambles
 - **Decisions:** Give me options with tradeoffs, not just one answer — I like
